@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="710.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.grundelementefx.HelloController">
+   <children>
+      <VBox layoutX="31.0" layoutY="26.0" maxWidth="-Infinity" prefHeight="102.0" prefWidth="83.0">
+         <children>
+            <RadioButton id="rbGreen" fx:id="rbGreen" alignment="TOP_LEFT" mnemonicParsing="false" onMouseClicked="#onGreenRbClick" text="Grün">
+               <toggleGroup>
+                  <ToggleGroup fx:id="color" />
+               </toggleGroup></RadioButton>
+            <RadioButton id="rbBlue" fx:id="rbBlue" alignment="TOP_LEFT" mnemonicParsing="false" onMouseClicked="#onBlueRbClick" text="Blau" toggleGroup="$color" />
+            <RadioButton id="rbRed" fx:id="rbRed" mnemonicParsing="false" onMouseClicked="#onRedRbClick" text="Rot" toggleGroup="$color" />
+         </children>
+      </VBox>
+      <Label id="lblColor" fx:id="lblColor" layoutX="137.0" layoutY="26.0" prefHeight="102.0" prefWidth="133.0" />
+      <VBox layoutX="31.0" layoutY="146.0" prefHeight="35.0" prefWidth="305.0">
+         <children>
+            <HBox prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <CheckBox id="cbText1" fx:id="cbText1" mnemonicParsing="false" onMouseClicked="#onCbText1Clicked" prefHeight="17.0" prefWidth="124.0" text="1.Text" />
+                  <Label id="lblText1" fx:id="lblText1" prefHeight="17.0" prefWidth="131.0" text="Das ist der erste Text" visible="false" />
+               </children>
+            </HBox>
+            <HBox prefHeight="100.0" prefWidth="200.0">
+               <children>
+                  <CheckBox id="cbText2" fx:id="cbText2" mnemonicParsing="false" onMouseClicked="#OnCbText2Clicked" prefHeight="17.0" prefWidth="123.0" text="2.Text" />
+                  <Label id="lblText2" fx:id="lblText2" prefHeight="17.0" prefWidth="133.0" text="Das ist der zweite Text" visible="false" />
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+      <ComboBox id="cbTest" fx:id="cbTest" layoutX="294.0" layoutY="198.0" prefWidth="150.0" />
+      <TextField id="txtText" fx:id="txtText" layoutX="294.0" layoutY="57.0" />
+      <Button id="btnText" fx:id="btnText" layoutX="324.0" layoutY="106.0" onAction="#onHelloButtonClick" text="Text anzeigen" />
+      <Slider id="sldZahl" fx:id="sldZahl" layoutX="46.0" layoutY="286.0" prefHeight="45.0" prefWidth="452.0" />
+      <Label id="lblSlider" fx:id="lblSlider" layoutX="257.0" layoutY="331.0" text="Label" />
+      <Button id="btnBeenden" fx:id="btnBeenden" layoutX="537.0" layoutY="291.0" mnemonicParsing="false" prefHeight="79.0" prefWidth="150.0" text="Beenden" />
+      <ListView id="lstTest" fx:id="lstTest" layoutX="487.0" layoutY="31.0" prefHeight="200.0" prefWidth="200.0" />
+   </children>
+</AnchorPane>
